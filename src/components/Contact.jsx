@@ -1,6 +1,6 @@
 import React from 'react';
 import { motion } from 'framer-motion';
-import { FaLinkedin, FaGithub, FaEnvelope } from 'react-icons/fa';
+import { FaLinkedin, FaGithub, FaEnvelope, FaWhatsapp, FaPhone } from 'react-icons/fa';
 
 const Contact = () => {
     return (
@@ -28,15 +28,21 @@ const Contact = () => {
                     initial={{ opacity: 0, scale: 0.9 }}
                     whileInView={{ opacity: 1, scale: 1 }}
                     viewport={{ once: true }}
-                    style={{ display: 'flex', justifyContent: 'center', gap: '2rem', marginBottom: '4rem' }}
+                    style={{ display: 'flex', justifyContent: 'center', gap: '1.5rem', marginBottom: '4rem', flexWrap: 'wrap' }}
                 >
-                    <a href="mailto:sachin@panapps.co" className="btn" style={{ display: 'flex', alignItems: 'center', gap: '0.5rem' }}>
-                        <FaEnvelope /> Say Hello
+                    <a href="mailto:sachinm06@aol.com" className="btn" style={{ display: 'flex', alignItems: 'center', gap: '0.5rem' }}>
+                        <FaEnvelope /> Let's Connect
+                    </a>
+                    <a href="https://wa.me/919747176586" target="_blank" rel="noopener noreferrer" className="btn" style={{ display: 'flex', alignItems: 'center', gap: '0.5rem' }}>
+                        <FaWhatsapp style={{ fontSize: '1.5rem' }} /> WhatsApp
+                    </a>
+                    <a href="tel:+918655097459" className="btn" style={{ display: 'flex', alignItems: 'center', gap: '0.5rem' }}>
+                        <FaPhone /> +91 8655097459
                     </a>
                 </motion.div>
 
                 <div style={{ display: 'flex', justifyContent: 'center', gap: '2rem' }}>
-                    <a href="https://www.linkedin.com/in/sachin-m-sibichan/" target="_blank" rel="noopener noreferrer" style={{ fontSize: '2rem', color: '#fff' }}>
+                    <a href="https://www.linkedin.com/in/sachin-s-6733baa3/" target="_blank" rel="noopener noreferrer" style={{ fontSize: '2rem', color: '#fff' }}>
                         <FaLinkedin />
                     </a>
                     <a href="https://github.com/Sachinm06" target="_blank" rel="noopener noreferrer" style={{ fontSize: '2rem', color: '#fff' }}>
@@ -45,7 +51,7 @@ const Contact = () => {
                 </div>
 
                 <footer style={{ marginTop: '5rem', color: 'var(--text-secondary)', fontSize: '0.9rem' }}>
-                    <p>© {new Date().getFullYear()} Sachin M Sibichan. All rights reserved.</p>
+                    <p>© {new Date().getFullYear()} Sachin Sibichan. All rights reserved.</p>
                 </footer>
             </div>
         </section>

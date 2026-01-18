@@ -1,5 +1,6 @@
 import React from 'react';
 import { motion } from 'framer-motion';
+import { FaLinkedin } from 'react-icons/fa';
 
 const Hero = () => {
     return (
@@ -71,7 +72,7 @@ const Hero = () => {
                         marginBottom: '1.5rem'
                     }}
                 >
-                    Sachin M Sibichan
+                    Sachin Sibichan
                 </motion.h1>
 
                 <motion.p
@@ -85,7 +86,7 @@ const Hero = () => {
                         margin: '0 auto 2rem auto'
                     }}
                 >
-                    Building scalable solutions at PanApps Inc. Specializing in modern web development with Vue, React, and Node.js.
+                    Working as a software developer with 3+ years of experience, currently building scalable solutions at PanApps Inc. Specializing in modern web development with Vue, React, and Node.js.
                 </motion.p>
 
                 <motion.div
@@ -112,9 +113,8 @@ const Hero = () => {
                     transition={{ duration: 0.5, delay: 0.6 }}
                     style={{ display: 'flex', gap: '1rem', justifyContent: 'center' }}
                 >
-                    <a href="/resume.pdf" download className="btn" style={{ display: 'flex', alignItems: 'center', gap: '0.5rem' }}>
-                        Resume
-                        <svg stroke="currentColor" fill="currentColor" strokeWidth="0" viewBox="0 0 24 24" height="1em" width="1em" xmlns="http://www.w3.org/2000/svg"><path fill="none" d="M0 0h24v24H0z"></path><path d="M19.35 10.04C18.67 6.59 15.64 4 12 4 9.11 4 6.6 5.64 5.35 8.04 2.34 8.36 0 10.91 0 14c0 3.31 2.69 6 6 6h13c2.76 0 5-2.24 5-5 0-2.64-2.05-4.78-4.65-4.96zM17 13l-5 5-5-5h3V9h4v4h3z"></path></svg>
+                    <a href="https://www.linkedin.com/in/sachin-s-6733baa3/" target="_blank" rel="noopener noreferrer" className="btn" style={{ display: 'flex', alignItems: 'center', gap: '0.5rem' }}>
+                        <FaLinkedin /> LinkedIn
                     </a>
                 </motion.div>
             </div>

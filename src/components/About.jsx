@@ -29,7 +29,7 @@ const About = () => {
                         style={{ fontSize: '1.1rem', color: '#ccc' }}
                     >
                         <p style={{ marginBottom: '1.5rem' }}>
-                            Hello! I'm <span style={{ color: 'var(--primary-color)', fontWeight: 600 }}>Sachin M Sibichan</span>, a dedicated developer working at <span style={{ color: '#fff' }}>PanApps Inc.</span> My journey in technology is driven by a passion for building scalable and efficient web applications.
+                            Hello! I'm <span style={{ color: 'var(--primary-color)', fontWeight: 600 }}>Sachin Sibichan</span>, a dedicated developer with 3+ years of experience, presently working at <span style={{ color: '#fff' }}>PanApps Inc.</span> My journey in technology is driven by a passion for building scalable and efficient web applications.
                         </p>
                         <p style={{ marginBottom: '1.5rem' }}>
                             With a strong foundation in <span style={{ color: '#fff' }}>Vue.js, React, and Node.js</span>, I specialize in creating seamless user experiences and robust backend systems. I am constantly exploring new technologies and methodologies to stay ahead in the ever-evolving tech landscape.
