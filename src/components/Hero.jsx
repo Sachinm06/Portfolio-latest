@@ -1,6 +1,6 @@
 import React from 'react';
 import { motion } from 'framer-motion';
-import { FaLinkedin } from 'react-icons/fa';
+import { FaLinkedin, FaGithub } from 'react-icons/fa';
 
 const Hero = () => {
     return (
@@ -64,13 +64,7 @@ const Hero = () => {
                     initial={{ opacity: 0, y: 30 }}
                     animate={{ opacity: 1, y: 0 }}
                     transition={{ duration: 0.5, delay: 0.2 }}
-                    className="text-gradient"
-                    style={{
-                        fontSize: 'clamp(3rem, 8vw, 6rem)',
-                        fontWeight: 800,
-                        lineHeight: 1.1,
-                        marginBottom: '1.5rem'
-                    }}
+                    className="text-gradient hero-title"
                 >
                     Sachin Sibichan
                 </motion.h1>
@@ -79,33 +73,10 @@ const Hero = () => {
                     initial={{ opacity: 0, y: 30 }}
                     animate={{ opacity: 1, y: 0 }}
                     transition={{ duration: 0.5, delay: 0.4 }}
-                    style={{
-                        fontSize: 'clamp(1rem, 2vw, 1.5rem)',
-                        color: 'var(--text-secondary)',
-                        maxWidth: '800px',
-                        margin: '0 auto 2rem auto'
-                    }}
+                    className="hero-desc"
                 >
                     Working as a software developer with 3+ years of experience, currently building scalable solutions at PanApps Inc. Specializing in modern web development with Vue, React, and Node.js.
                 </motion.p>
-
-                <motion.div
-                    initial={{ opacity: 0, scale: 0.9 }}
-                    animate={{ opacity: 1, scale: 1 }}
-                    transition={{ duration: 0.5, delay: 0.5 }}
-                    style={{ marginBottom: '3rem' }}
-                >
-                    <span style={{
-                        padding: '0.5rem 1.5rem',
-                        background: 'rgba(0, 220, 130, 0.1)',
-                        border: '1px solid var(--primary-color)',
-                        borderRadius: '30px',
-                        color: 'var(--primary-color)',
-                        fontWeight: 600
-                    }}>
-                        3+ Years of Experience
-                    </span>
-                </motion.div>
 
                 <motion.div
                     initial={{ opacity: 0, y: 30 }}
@@ -115,6 +86,9 @@ const Hero = () => {
                 >
                     <a href="https://www.linkedin.com/in/sachin-s-6733baa3/" target="_blank" rel="noopener noreferrer" className="btn" style={{ display: 'flex', alignItems: 'center', gap: '0.5rem' }}>
                         <FaLinkedin /> LinkedIn
+                    </a>
+                    <a href="https://github.com/Sachinm06" target="_blank" rel="noopener noreferrer" className="btn btn-outline-white" style={{ display: 'flex', alignItems: 'center', gap: '0.5rem' }}>
+                        <FaGithub /> GitHub
                     </a>
                 </motion.div>
             </div>

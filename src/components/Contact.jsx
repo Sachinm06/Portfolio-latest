@@ -21,7 +21,7 @@ const Contact = () => {
                     viewport={{ once: true }}
                     style={{ maxWidth: '600px', margin: '0 auto 3rem auto', color: 'var(--text-secondary)', fontSize: '1.2rem' }}
                 >
-                    I'm currently looking for new opportunities and collaborations. Whether you have a question or just want to say hi, I'll try my best to get back to you!
+                    I'm currently available for freelance projects. Whether you have a question or just want to say hi, I'll try my best to get back to you!
                 </motion.p>
 
                 <motion.div
